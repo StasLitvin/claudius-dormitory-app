@@ -1,0 +1,8 @@
+flask
+werkzeug
+mysql-connector-python
+numpy
+pandas
+scikit-learn
+joblib
+python-dotenv
